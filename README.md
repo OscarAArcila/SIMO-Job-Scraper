@@ -453,7 +453,7 @@ Please open an issue describing the change before submitting a large pull reques
 
 ## License
 
-This project is provided as-is. Add your preferred license here (e.g., MIT, Apache-2.0) before publishing to GitHub.
+This project is provided as-is.
 
 ---
 
